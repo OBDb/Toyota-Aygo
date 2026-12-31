@@ -19,6 +19,9 @@ test_cases:
     AYGO_FLI_VOL: 5.54822
   response: 7C80361292A
 - expected_values:
+    AYGO_FLI_VOL: 5.94452
+  response: 7C80361292D
+- expected_values:
     AYGO_FLI_VOL: 6.20872
   response: 7C80361292F
 - expected_values:
