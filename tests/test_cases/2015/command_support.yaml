@@ -39,6 +39,9 @@ supported_commands_by_ecu:
   - 0147:TP_B
   - 0149:APP_D
   - 014A:APP_E
+  - 014C:TAC_PCT
+  - 014D:MIL_TIME
+  - 014E:CLR_TIME
   - 7E0.0131:CLR_DIST
   - 7E0.7E8.2121:AYGO_CC_S
 unsupported_commands_by_ecu:

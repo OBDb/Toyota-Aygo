@@ -31,6 +31,13 @@ supported_commands_by_ecu:
   - 0144:EQ_RAT
   - 0145:TP_R
   - 0146:AAT
+  - 0147:TP_B
+  - 0149:APP_D
+  - 014A:APP_E
+  - 014C:TAC_PCT
+  - 014D:MIL_TIME
+  - 014E:CLR_TIME
+  - 0151:FUEL_TYP
 unsupported_commands_by_ecu:
   "6F1":
   - 6F1.22DA2E
